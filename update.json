@@ -1,8 +1,8 @@
 {
- "versionCode": 3,
- "versionName": "0.3.0",
- "apk": "PocketRanger-0.3.0.apk",
- "sha256": "9991ba37c1ebdd9d5b9ab312cabc64728794635a1238c99eb2dcf3b1c377e542",
- "bytes": 101742283,
- "notes": "Adds the update button. From now on, new versions can be installed from the Setup page."
+ "versionCode": 4,
+ "versionName": "0.4.0",
+ "apk": "PocketRanger-0.4.0.apk",
+ "sha256": "ee75fc9c95b20feaa8ca2f9cb6447ffd09f3be2503eba3c70ac9d179d779dc95",
+ "bytes": 95889726,
+ "notes": "New look, a natural voice that works with no signal (download it once on the Setup page), a conversation page, and a guess-the-animal quiz."
 }
