@@ -1,0 +1,8 @@
+{
+ "versionCode": 3,
+ "versionName": "0.3.0",
+ "apk": "PocketRanger-0.3.0.apk",
+ "sha256": "9991ba37c1ebdd9d5b9ab312cabc64728794635a1238c99eb2dcf3b1c377e542",
+ "bytes": 101742283,
+ "notes": "Adds the update button. From now on, new versions can be installed from the Setup page."
+}
