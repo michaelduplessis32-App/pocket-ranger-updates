@@ -4,5 +4,5 @@
  "apk": "PocketRanger-1.1.0.apk",
  "sha256": "47b4f4f2a369a8441c8c6ea5cd2dc22a355f3cb95500aab5c8c67184c585241d",
  "bytes": 100532548,
- "notes": "Talks and answers better. With signal and your own free Google Gemini key (Setup, Google Gemini), it can answer any question. With no signal it knows about 390 more answers, understands questions asked in other words, asks back when it isn't sure, waits until you finish your sentence, and knows sunrise and sunset."
+ "notes": "Talks and answers better. With signal and your own free Google Gemini key (Setup, Google Gemini), it can answer any question. With no signal it knows 460 more answers, understands questions asked in other words, asks back when it isn't sure, waits until you finish your sentence, and knows sunrise and sunset."
 }
