@@ -1,8 +1,8 @@
 {
- "versionCode": 6,
- "versionName": "0.6.0",
- "apk": "PocketRanger-0.6.0.apk",
- "sha256": "5126ee9b1999d39a158f6cb4e03da810b4680ff6739a97732e1e88707a3423c2",
- "bytes": 96867471,
- "notes": "The guide can now be used on your car's screen through Android Auto. Open Setup, In your car, for the steps. A pause button too."
+ "versionCode": 7,
+ "versionName": "0.7.0",
+ "apk": "PocketRanger-0.7.0.apk",
+ "sha256": "827161692c4c15fcb25ba8cf4b2616e5468d659b8aef7cc8860b2967ff1d2ade",
+ "bytes": 97321162,
+ "notes": "The guide now knows 47 roads: it tells you about the road you are on. Ask 'tell me about the S28' or 'which road is best for leopards'. 18 more animals, newer animal counts, park history and rocks."
 }
