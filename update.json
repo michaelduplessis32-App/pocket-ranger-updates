@@ -1,8 +1,8 @@
 {
- "versionCode": 9,
- "versionName": "0.9.0",
- "apk": "PocketRanger-0.9.0.apk",
- "sha256": "0b0e72c352081cbdd471dabca648f670a8a85bc4dc94288894a64675636c2ff7",
- "bytes": 98022389,
- "notes": "Day and Dark look: the app now starts in Day, and one tap on the sun or moon changes it. A brighter map, quick buttons for animals, water, camps and picnic sites, and a shorter Setup page."
+ "versionCode": 10,
+ "versionName": "1.0.0",
+ "apk": "PocketRanger-1.0.0.apk",
+ "sha256": "3c9d79d5cbe7130b20efc9da71e6e021b34796781d09bcdc69806ba2cbd2d791",
+ "bytes": 99189392,
+ "notes": "Pictures of the animals the guide talks about, one tap on Seen marks an animal on the map, more map while driving, a livelier guide that doesn't repeat itself and answers many more questions with no signal, half hours when planning, photo editing, no more closed-road marks, and a map picture on Android Auto."
 }
