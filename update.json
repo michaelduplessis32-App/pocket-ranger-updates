@@ -1,8 +1,8 @@
 {
- "versionCode": 4,
- "versionName": "0.4.0",
- "apk": "PocketRanger-0.4.0.apk",
- "sha256": "ee75fc9c95b20feaa8ca2f9cb6447ffd09f3be2503eba3c70ac9d179d779dc95",
- "bytes": 95889726,
- "notes": "New look, a natural voice that works with no signal (download it once on the Setup page), a conversation page, and a guess-the-animal quiz."
+ "versionCode": 5,
+ "versionName": "0.5.0",
+ "apk": "PocketRanger-0.5.0.apk",
+ "sha256": "8ffaf7ba3f3dc5ad85ebf5b7ae1bac4462bc4d7c65c416428623167cb4c1f381",
+ "bytes": 95910442,
+ "notes": "The guide now talks by itself while you drive: about the area, the animals, where to look and what to look for. It works with no signal."
 }
