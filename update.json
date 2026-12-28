@@ -1,8 +1,8 @@
 {
- "versionCode": 7,
- "versionName": "0.7.0",
- "apk": "PocketRanger-0.7.0.apk",
- "sha256": "827161692c4c15fcb25ba8cf4b2616e5468d659b8aef7cc8860b2967ff1d2ade",
- "bytes": 97321162,
- "notes": "The guide now knows 47 roads: it tells you about the road you are on. Ask 'tell me about the S28' or 'which road is best for leopards'. 18 more animals, newer animal counts, park history and rocks."
+ "versionCode": 8,
+ "versionName": "0.8.0",
+ "apk": "PocketRanger-0.8.0.apk",
+ "sha256": "55bf345c1919b08fbf83c8a580755c46efb9140faf0d6a6baecdc63c30663306",
+ "bytes": 96495732,
+ "notes": "Navigation: say \"take me to Sunset Dam\" or \"take me to a good spot for lions\". A new map and a new look. Drives from every camp and gate. 39 more birds, and Afrikaans names."
 }
