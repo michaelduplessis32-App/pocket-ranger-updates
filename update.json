@@ -1,8 +1,8 @@
 {
- "versionCode": 10,
- "versionName": "1.0.0",
- "apk": "PocketRanger-1.0.0.apk",
- "sha256": "3c9d79d5cbe7130b20efc9da71e6e021b34796781d09bcdc69806ba2cbd2d791",
- "bytes": 99189392,
- "notes": "Pictures of the animals the guide talks about, one tap on Seen marks an animal on the map, more map while driving, a livelier guide that doesn't repeat itself and answers many more questions with no signal, half hours when planning, photo editing, no more closed-road marks, and a map picture on Android Auto."
+ "versionCode": 11,
+ "versionName": "1.1.0",
+ "apk": "PocketRanger-1.1.0.apk",
+ "sha256": "47b4f4f2a369a8441c8c6ea5cd2dc22a355f3cb95500aab5c8c67184c585241d",
+ "bytes": 100532548,
+ "notes": "Talks and answers better. With signal and your own free Google Gemini key (Setup, Google Gemini), it can answer any question. With no signal it knows about 390 more answers, understands questions asked in other words, asks back when it isn't sure, waits until you finish your sentence, and knows sunrise and sunset."
 }
