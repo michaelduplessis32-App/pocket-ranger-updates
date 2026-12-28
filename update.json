@@ -1,8 +1,8 @@
 {
- "versionCode": 5,
- "versionName": "0.5.0",
- "apk": "PocketRanger-0.5.0.apk",
- "sha256": "8ffaf7ba3f3dc5ad85ebf5b7ae1bac4462bc4d7c65c416428623167cb4c1f381",
- "bytes": 95910442,
- "notes": "The guide now talks by itself while you drive: about the area, the animals, where to look and what to look for. It works with no signal."
+ "versionCode": 6,
+ "versionName": "0.6.0",
+ "apk": "PocketRanger-0.6.0.apk",
+ "sha256": "5126ee9b1999d39a158f6cb4e03da810b4680ff6739a97732e1e88707a3423c2",
+ "bytes": 96867471,
+ "notes": "The guide can now be used on your car's screen through Android Auto. Open Setup, In your car, for the steps. A pause button too."
 }
