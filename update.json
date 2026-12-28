@@ -1,8 +1,8 @@
 {
- "versionCode": 8,
- "versionName": "0.8.0",
- "apk": "PocketRanger-0.8.0.apk",
- "sha256": "55bf345c1919b08fbf83c8a580755c46efb9140faf0d6a6baecdc63c30663306",
- "bytes": 96495732,
- "notes": "Navigation: say \"take me to Sunset Dam\" or \"take me to a good spot for lions\". A new map and a new look. Drives from every camp and gate. 39 more birds, and Afrikaans names."
+ "versionCode": 9,
+ "versionName": "0.9.0",
+ "apk": "PocketRanger-0.9.0.apk",
+ "sha256": "0b0e72c352081cbdd471dabca648f670a8a85bc4dc94288894a64675636c2ff7",
+ "bytes": 98022389,
+ "notes": "Day and Dark look: the app now starts in Day, and one tap on the sun or moon changes it. A brighter map, quick buttons for animals, water, camps and picnic sites, and a shorter Setup page."
 }
