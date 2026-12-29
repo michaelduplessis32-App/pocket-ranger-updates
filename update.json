@@ -1,8 +1,8 @@
 {
- "versionCode": 11,
- "versionName": "1.1.0",
- "apk": "PocketRanger-1.1.0.apk",
- "sha256": "47b4f4f2a369a8441c8c6ea5cd2dc22a355f3cb95500aab5c8c67184c585241d",
- "bytes": 100532548,
- "notes": "Talks and answers better. With signal and your own free Google Gemini key (Setup, Google Gemini), it can answer any question. With no signal it knows 460 more answers, understands questions asked in other words, asks back when it isn't sure, waits until you finish your sentence, and knows sunrise and sunset."
+ "versionCode": 12,
+ "versionName": "1.2.0",
+ "apk": "PocketRanger-1.2.0.apk",
+ "sha256": "8ea9d1e8b94ee1da2e623bfa7290db97a792e0df922bc4e11fa55b471167470d",
+ "bytes": 100605232,
+ "notes": "Find a drive is new. Choose where you want to go, add as many as nine stops, compare up to three routes on the map and tap Start. The guide leads you from stop to stop. You can also say: take me to Lower Sabie via Sunset Dam, add a stop, or skip this stop."
 }
