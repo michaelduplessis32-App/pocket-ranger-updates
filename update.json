@@ -1,8 +1,8 @@
 {
- "versionCode": 17,
- "versionName": "1.4.0",
- "apk": "PocketRanger-1.4.0.apk",
- "sha256": "af9b25321b489ea3da307aa1d6265472e2dfc24874e33fdd1e1bff0c9351135a",
- "bytes": 104375751,
- "notes": "Talks on when you say yes. Continuous chat. Loops with a picnic stop. Looks up what it doesn't know when there is signal. 116 new stories and more facts on 428 species. Shorter text in the car."
+ "versionCode": 18,
+ "versionName": "1.5.0",
+ "apk": "PocketRanger-1.5.0.apk",
+ "sha256": "40aba70269f341e91e4bb99b3cee0d79534cd724dc1e8bc639819a03e8198331",
+ "bytes": 104410929,
+ "notes": "The guide now tells the whole story, in full sentences: Jock of the Bushveld, the Voortrekkers, and the heritage sites and graves beside the road. Longer animal stories, and a polite and friendly manner."
 }
