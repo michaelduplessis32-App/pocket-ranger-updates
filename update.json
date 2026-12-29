@@ -1,8 +1,8 @@
 {
- "versionCode": 13,
- "versionName": "1.2.1",
- "apk": "PocketRanger-1.2.1.apk",
- "sha256": "91f44ef76a3f2b7ad749640f654d360a3541281365ab64abf26efd0a51ba56cf",
- "bytes": 102487730,
- "notes": "The guide speaks in full sentences and says local names correctly. Get the clearer voice once on the Setup page (129 MB, use Wi-Fi)."
+ "versionCode": 14,
+ "versionName": "1.2.2",
+ "apk": "PocketRanger-1.2.2.apk",
+ "sha256": "952632155c1119fd2a62e3c431d9a9df203fa820656f933bebc707dfaea4ccc5",
+ "bytes": 100616328,
+ "notes": "Android Auto: the map fills the whole picture, and the animal pops up on it."
 }
