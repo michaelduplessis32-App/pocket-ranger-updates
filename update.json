@@ -1,8 +1,8 @@
 {
- "versionCode": 15,
- "versionName": "1.3.0",
- "apk": "PocketRanger-1.3.0.apk",
- "sha256": "06ccbf1dd1af8739026b76a86876bad64ecebb6c90193c22f53736716379d5b2",
- "bytes": 104196816,
- "notes": "You can see and hear when I am listening. Choose the animal from pictures when I am not sure. I help you identify what you describe. Many more birds, trees, snakes and insects. In the car: next turn, distance to go and arrival time."
+ "versionCode": 16,
+ "versionName": "1.3.1",
+ "apk": "PocketRanger-1.3.1.apk",
+ "sha256": "6111397b716ab48549a1908edf3add05fcd5cc42e2a40eeed2fc3c34bfacae56",
+ "bytes": 104206100,
+ "notes": "Fewer crashes: the app uses much less memory, small failures no longer close it, and a drive goes on by itself when the app was closed."
 }
