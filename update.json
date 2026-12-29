@@ -1,8 +1,8 @@
 {
- "versionCode": 16,
- "versionName": "1.3.1",
- "apk": "PocketRanger-1.3.1.apk",
- "sha256": "6111397b716ab48549a1908edf3add05fcd5cc42e2a40eeed2fc3c34bfacae56",
- "bytes": 104206100,
- "notes": "Fewer crashes: the app uses much less memory, small failures no longer close it, and a drive goes on by itself when the app was closed."
+ "versionCode": 17,
+ "versionName": "1.4.0",
+ "apk": "PocketRanger-1.4.0.apk",
+ "sha256": "af9b25321b489ea3da307aa1d6265472e2dfc24874e33fdd1e1bff0c9351135a",
+ "bytes": 104375751,
+ "notes": "Talks on when you say yes. Continuous chat. Loops with a picnic stop. Looks up what it doesn't know when there is signal. 116 new stories and more facts on 428 species. Shorter text in the car."
 }
