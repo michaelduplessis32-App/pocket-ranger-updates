@@ -1,8 +1,8 @@
 {
- "versionCode": 12,
- "versionName": "1.2.0",
- "apk": "PocketRanger-1.2.0.apk",
- "sha256": "8ea9d1e8b94ee1da2e623bfa7290db97a792e0df922bc4e11fa55b471167470d",
- "bytes": 100605232,
- "notes": "Find a drive is new. Choose where you want to go, add as many as nine stops, compare up to three routes on the map and tap Start. The guide leads you from stop to stop. You can also say: take me to Lower Sabie via Sunset Dam, add a stop, or skip this stop."
+ "versionCode": 13,
+ "versionName": "1.2.1",
+ "apk": "PocketRanger-1.2.1.apk",
+ "sha256": "91f44ef76a3f2b7ad749640f654d360a3541281365ab64abf26efd0a51ba56cf",
+ "bytes": 102487730,
+ "notes": "The guide speaks in full sentences and says local names correctly. Get the clearer voice once on the Setup page (129 MB, use Wi-Fi)."
 }
